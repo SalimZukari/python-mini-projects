@@ -1,0 +1,5 @@
+__pycache__/
+.venv/
+# Data files the tools create
+expenses.csv
+task.csv
